@@ -21,9 +21,9 @@
 
 ## About
 
-Hi! I'm Oscar, a software engineer working on AI, and a hobbyist security researcher from Mataró, Barcelona.
-I'm co-founder and CTO at [Intake](https://www.intake.es), a startup inside [Lanzadera](https://lanzadera.es), where I lead the backend, infra, and AI, mostly in Python.
-I also build and contribute to open source whenever I get the chance.
+Hi! I'm Oscar, an AI engineer from Mataró, Barcelona.
+I'm co-founder and CTO at [Intake](https://www.intake.es), a startup inside [Lanzadera](https://lanzadera.es), where I build our AI agent and everything around it, mostly in Python.
+I also build open-source tools for coding agents, and I still do security research on the side.
 
 I write about it at [bytay.dev](https://bytay.dev).
 
