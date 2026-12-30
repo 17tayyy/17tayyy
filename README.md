@@ -38,7 +38,6 @@ I write about it at [bytay.dev](https://bytay.dev).
 | **[wong](https://github.com/17tayyy/wong)** | An external brain for coding agents: Claude Code's memory on your own server, synced to every machine and checked against the code, commits and issues it cites. · [wong.bytay.dev](https://wong.bytay.dev) |
 | **[Mothlog](https://github.com/intake-es/mothlog)** | A self-hosted error tracker that speaks the Sentry protocol, with an MCP server so coding agents can fix what breaks. It catches Intake's backend errors. |
 | **[Uatu](https://github.com/17tayyy/uatu)** | A dark-vessel detector for the Spanish coast that paired Sentinel-1 radar detections with AIS to find ships that were not broadcasting. It ran 24/7 on a homelab for several weeks. |
-| **[haiku-thinking-bench](https://github.com/17tayyy/haiku-thinking-bench)** | A benchmark of whether turning thinking off makes Claude Haiku 5.5 skip the tool calls a support agent needs, like handing off to a person. |
 
 
 ---
