@@ -32,8 +32,9 @@ I write about it at [bytay.dev](https://bytay.dev).
 
 ## Projects
 
-| **[ArdiQ](https://github.com/17tayyy/ardiq)** | A distributed task queue for Python with a Rust core, backed by Redis Streams. It runs every background job at Intake. · [ardiq.bytay.dev](https://ardiq.bytay.dev) |
+| **[kamar](https://github.com/17tayyy/kamar)** | My own software factory: hand it issues and coding agents work on them in parallel, each in its own copy of the repository. Your checks and a reviewer agent judge every change before it becomes a draft pull request. |
 |:---|:---|
+| **[ArdiQ](https://github.com/17tayyy/ardiq)** | A distributed task queue for Python with a Rust core, backed by Redis Streams. It runs every background job at Intake. · [ardiq.bytay.dev](https://ardiq.bytay.dev) |
 | **[wong](https://github.com/17tayyy/wong)** | An external brain for coding agents: Claude Code's memory on your own server, synced to every machine and checked against the code, commits and issues it cites. · [wong.bytay.dev](https://wong.bytay.dev) |
 | **[Mothlog](https://github.com/intake-es/mothlog)** | A self-hosted error tracker that speaks the Sentry protocol, with an MCP server so coding agents can fix what breaks. It catches Intake's backend errors. |
 | **[Uatu](https://github.com/17tayyy/uatu)** | A dark-vessel detector for the Spanish coast that paired Sentinel-1 radar detections with AIS to find ships that were not broadcasting. It ran 24/7 on a homelab for several weeks. |
